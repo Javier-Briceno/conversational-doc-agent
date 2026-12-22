@@ -29,6 +29,14 @@ The agent decides which tool to call. That choice is made by the model, so it ca
 
 ## Limits
 
-- Tested by hand with a few questions on the Weidmüller report. There are no automated tests.
+- Tested by hand with a few questions on the Weidmüller report.
 - A new document needs a new retrieval node with its own filter.
 - The chat has no authentication. Run it locally only.
+
+## Tests
+
+Run `node --test` from the repository root with Node.js 22. No dependencies are required.
+
+## License
+
+[MIT](LICENSE)

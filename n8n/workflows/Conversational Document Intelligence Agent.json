@@ -95,13 +95,7 @@
         -96
       ],
       "id": "16a98292-4590-430b-91dc-de1cf3017856",
-      "name": "Postgres PGVector Store",
-      "credentials": {
-        "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
-          "name": "Postgres account"
-        }
-      }
+      "name": "Postgres PGVector Store"
     },
     {
       "parameters": {
@@ -114,13 +108,7 @@
         128
       ],
       "id": "e8de8c71-8d00-4838-898c-4af49feab0c4",
-      "name": "Embeddings OpenAI",
-      "credentials": {
-        "openAiApi": {
-          "id": "43uQLsFrlATdPps2",
-          "name": "OpenAi account"
-        }
-      }
+      "name": "Embeddings OpenAI"
     },
     {
       "parameters": {
@@ -187,13 +175,7 @@
         624
       ],
       "id": "71770466-3a31-4c61-9f51-f41976ebc488",
-      "name": "Embeddings OpenAI1",
-      "credentials": {
-        "openAiApi": {
-          "id": "43uQLsFrlATdPps2",
-          "name": "OpenAi account"
-        }
-      }
+      "name": "Embeddings OpenAI1"
     },
     {
       "parameters": {
@@ -206,13 +188,7 @@
         496
       ],
       "id": "429b0873-4734-4cbf-b055-3b95b4904c26",
-      "name": "Postgres Chat Memory",
-      "credentials": {
-        "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
-          "name": "Postgres account"
-        }
-      }
+      "name": "Postgres Chat Memory"
     },
     {
       "parameters": {
@@ -234,13 +210,7 @@
         480
       ],
       "id": "1b24bdf9-4a6e-4aed-8ab3-1e3f6cbf2b90",
-      "name": "Anthropic Chat Model",
-      "credentials": {
-        "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
-          "name": "Anthropic account"
-        }
-      }
+      "name": "Anthropic Chat Model"
     },
     {
       "parameters": {
@@ -266,13 +236,7 @@
         496
       ],
       "id": "57f1ab0b-4ccc-4492-baae-c14004e7aff9",
-      "name": "Weidmüller Postgres PGVector Store",
-      "credentials": {
-        "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
-          "name": "Postgres account"
-        }
-      }
+      "name": "Weidmüller Postgres PGVector Store"
     },
     {
       "parameters": {
@@ -298,13 +262,7 @@
         496
       ],
       "id": "fbc138bf-00a5-4fc9-a673-6654ebe457b5",
-      "name": "Kärcher Postgres PGVector Store",
-      "credentials": {
-        "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
-          "name": "Postgres account"
-        }
-      }
+      "name": "Kärcher Postgres PGVector Store"
     },
     {
       "parameters": {
@@ -317,13 +275,7 @@
         640
       ],
       "id": "dd9a00e5-945b-4609-9f57-4749651c1293",
-      "name": "Embeddings OpenAI2",
-      "credentials": {
-        "openAiApi": {
-          "id": "43uQLsFrlATdPps2",
-          "name": "OpenAi account"
-        }
-      }
+      "name": "Embeddings OpenAI2"
     },
     {
       "parameters": {
@@ -336,13 +288,7 @@
         640
       ],
       "id": "298af3af-d0f1-4147-8d70-1fd04458dccf",
-      "name": "Embeddings OpenAI3",
-      "credentials": {
-        "openAiApi": {
-          "id": "43uQLsFrlATdPps2",
-          "name": "OpenAi account"
-        }
-      }
+      "name": "Embeddings OpenAI3"
     },
     {
       "parameters": {
@@ -368,13 +314,7 @@
         496
       ],
       "id": "f2aba261-633b-44cd-90c2-0df7493a9022",
-      "name": "Class Postgres PGVector Store1",
-      "credentials": {
-        "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
-          "name": "Postgres account"
-        }
-      }
+      "name": "Class Postgres PGVector Store1"
     }
   ],
   "pinData": {},
