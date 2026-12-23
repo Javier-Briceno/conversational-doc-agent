@@ -29,7 +29,8 @@ The agent decides which tool to call. That choice is made by the model, so it ca
 
 ## Limits
 
-- Tested by hand with a few questions on the Weidmüller report.
+- This version was never run from start to finish. It imports into n8n 2.4.7, and the tests only check the workflow file.
+- The version from March 2026, shown in the screenshots, was tested by hand with a few questions on the Weidmüller report.
 - A new document needs a new retrieval node with its own filter.
 - The chat has no authentication. Run it locally only.
 
