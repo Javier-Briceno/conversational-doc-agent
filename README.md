@@ -1,6 +1,6 @@
 # Conversational Document Agent
 
-A small n8n proof of concept: ask questions in a chat about several company annual reports (PDF). Each report has its own retrieval tool over a PostgreSQL vector store. Local prototype, not a production service.
+Answers questions in a chat about the annual reports of several companies. The reports are PDFs, and each one has its own search tool over a PostgreSQL vector store. This is a small n8n prototype for local use.
 
 ![Workflow overview](docs/images/workflow-overview.png)
 
@@ -29,6 +29,15 @@ The agent decides which tool to call. That choice is made by the model, so it ca
 
 ## Limits
 
-- Tested by hand with a few questions on the Weidmüller report. There are no automated tests.
+- This version was never run from start to finish. It imports into n8n 2.4.7, and the tests only check the workflow file.
+- The version from March 2026, shown in the screenshots, was tested by hand with a few questions on the Weidmüller report.
 - A new document needs a new retrieval node with its own filter.
 - The chat has no authentication. Run it locally only.
+
+## Tests
+
+Run `node --test` from the repository root with Node.js 22. No dependencies are required.
+
+## License
+
+[MIT](LICENSE)
