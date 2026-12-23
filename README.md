@@ -1,6 +1,6 @@
 # Conversational Document Agent
 
-A small n8n proof of concept: ask questions in a chat about several company annual reports (PDF). Each report has its own retrieval tool over a PostgreSQL vector store. Local prototype, not a production service.
+Answers questions in a chat about the annual reports of several companies. The reports are PDFs, and each one has its own search tool over a PostgreSQL vector store. This is a small n8n prototype for local use.
 
 ![Workflow overview](docs/images/workflow-overview.png)
 
